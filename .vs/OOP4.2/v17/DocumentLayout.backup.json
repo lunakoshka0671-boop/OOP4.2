@@ -1,0 +1,180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Student\\OOP4.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|C:\\Student\\OOP4.2\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC8877-455B-4D46-99D6-7F370D667A6F}|OOP4.2\\OOP4.2.vcxproj|C:\\Student\\OOP4.2\\OOP4.2\\QuadraticEquation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6FBC8877-455B-4D46-99D6-7F370D667A6F}|OOP4.2\\OOP4.2.vcxproj|solutionrelative:OOP4.2\\QuadraticEquation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC8877-455B-4D46-99D6-7F370D667A6F}|OOP4.2\\OOP4.2.vcxproj|C:\\Student\\OOP4.2\\OOP4.2\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6FBC8877-455B-4D46-99D6-7F370D667A6F}|OOP4.2\\OOP4.2.vcxproj|solutionrelative:OOP4.2\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC8877-455B-4D46-99D6-7F370D667A6F}|OOP4.2\\OOP4.2.vcxproj|C:\\Student\\OOP4.2\\OOP4.2\\QuadraticEquation.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6FBC8877-455B-4D46-99D6-7F370D667A6F}|OOP4.2\\OOP4.2.vcxproj|solutionrelative:OOP4.2\\QuadraticEquation.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC8877-455B-4D46-99D6-7F370D667A6F}|OOP4.2\\OOP4.2.vcxproj|C:\\Student\\OOP4.2\\OOP4.2\\LineEquation.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6FBC8877-455B-4D46-99D6-7F370D667A6F}|OOP4.2\\OOP4.2.vcxproj|solutionrelative:OOP4.2\\LineEquation.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC8877-455B-4D46-99D6-7F370D667A6F}|OOP4.2\\OOP4.2.vcxproj|C:\\Student\\OOP4.2\\OOP4.2\\LineEquation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6FBC8877-455B-4D46-99D6-7F370D667A6F}|OOP4.2\\OOP4.2.vcxproj|solutionrelative:OOP4.2\\LineEquation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC8877-455B-4D46-99D6-7F370D667A6F}|OOP4.2\\OOP4.2.vcxproj|C:\\Student\\OOP4.2\\OOP4.2\\Equation.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6FBC8877-455B-4D46-99D6-7F370D667A6F}|OOP4.2\\OOP4.2.vcxproj|solutionrelative:OOP4.2\\Equation.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBC8877-455B-4D46-99D6-7F370D667A6F}|OOP4.2\\OOP4.2.vcxproj|C:\\Student\\OOP4.2\\OOP4.2\\Equation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6FBC8877-455B-4D46-99D6-7F370D667A6F}|OOP4.2\\OOP4.2.vcxproj|solutionrelative:OOP4.2\\Equation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 23,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Student\\OOP4.2\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Student\\OOP4.2\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-28T10:19:52.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "C:\\Student\\OOP4.2\\OOP4.2\\Source.cpp",
+              "RelativeDocumentMoniker": "OOP4.2\\Source.cpp",
+              "ToolTip": "C:\\Student\\OOP4.2\\OOP4.2\\Source.cpp",
+              "RelativeToolTip": "OOP4.2\\Source.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-28T09:46:24.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuadraticEquation.cpp",
+              "DocumentMoniker": "C:\\Student\\OOP4.2\\OOP4.2\\QuadraticEquation.cpp",
+              "RelativeDocumentMoniker": "OOP4.2\\QuadraticEquation.cpp",
+              "ToolTip": "C:\\Student\\OOP4.2\\OOP4.2\\QuadraticEquation.cpp",
+              "RelativeToolTip": "OOP4.2\\QuadraticEquation.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-28T09:45:02.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuadraticEquation.h",
+              "DocumentMoniker": "C:\\Student\\OOP4.2\\OOP4.2\\QuadraticEquation.h",
+              "RelativeDocumentMoniker": "OOP4.2\\QuadraticEquation.h",
+              "ToolTip": "C:\\Student\\OOP4.2\\OOP4.2\\QuadraticEquation.h",
+              "RelativeToolTip": "OOP4.2\\QuadraticEquation.h",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-28T09:43:42.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LineEquation.cpp",
+              "DocumentMoniker": "C:\\Student\\OOP4.2\\OOP4.2\\LineEquation.cpp",
+              "RelativeDocumentMoniker": "OOP4.2\\LineEquation.cpp",
+              "ToolTip": "C:\\Student\\OOP4.2\\OOP4.2\\LineEquation.cpp",
+              "RelativeToolTip": "OOP4.2\\LineEquation.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-28T09:41:49.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LineEquation.h",
+              "DocumentMoniker": "C:\\Student\\OOP4.2\\OOP4.2\\LineEquation.h",
+              "RelativeDocumentMoniker": "OOP4.2\\LineEquation.h",
+              "ToolTip": "C:\\Student\\OOP4.2\\OOP4.2\\LineEquation.h",
+              "RelativeToolTip": "OOP4.2\\LineEquation.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-28T09:40:25.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Equation.cpp",
+              "DocumentMoniker": "C:\\Student\\OOP4.2\\OOP4.2\\Equation.cpp",
+              "RelativeDocumentMoniker": "OOP4.2\\Equation.cpp",
+              "ToolTip": "C:\\Student\\OOP4.2\\OOP4.2\\Equation.cpp",
+              "RelativeToolTip": "OOP4.2\\Equation.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-28T09:39:32.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Equation.h",
+              "DocumentMoniker": "C:\\Student\\OOP4.2\\OOP4.2\\Equation.h",
+              "RelativeDocumentMoniker": "OOP4.2\\Equation.h",
+              "ToolTip": "C:\\Student\\OOP4.2\\OOP4.2\\Equation.h",
+              "RelativeToolTip": "OOP4.2\\Equation.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-28T09:34:12.929Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
